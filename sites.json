@@ -1,0 +1,17 @@
+[
+  {
+    "name": "示例站点（请替换）",
+    "region": "EU",
+    "enabled": false,
+    "url": "https://www.example.com/cats/veterinary-diet?sort=discount",
+    "item_selector": "article.product-card",
+    "title_selector": ".product-title",
+    "price_selector": ".price",
+    "link_selector": "a",
+    "keywords": [
+      "prescription diet", "veterinary diet", "vet diet",
+      "renal", "urinary", "gastrointestinal", "hypoallergenic",
+      "k/d", "c/d", "i/d", "z/d", "diät"
+    ]
+  }
+]
